@@ -3,136 +3,236 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Alaoddin Alhaj Omaier | CV</title>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+<title>Alaoddin Alhaj Omaier | موقع شخصي</title>
+<meta name="description" content="موقع شخصي لعلاالدين الحاج عمير: إدارة معلومات، تحليل بيانات، وتطوير ويب باستخدام Python.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--primary:#1e3a8a;--secondary:#0f172a;--accent:#38bdf8;--bg:#f8fafc}
+:root{
+  --primary:#1e40af;
+  --secondary:#0f172a;
+  --accent:#38bdf8;
+  --glow:#22d3ee;
+  --bg:#f8fafc;
+  --surface:#ffffff;
+}
 *{box-sizing:border-box}
 body{margin:0;font-family:'Cairo',sans-serif;background:var(--bg);color:var(--secondary);line-height:1.9}
-header{background:linear-gradient(135deg,var(--primary),var(--secondary));color:#fff;padding:3rem 1.5rem;text-align:center}
-h1{margin:0;font-size:2.6rem}
+header{background:radial-gradient(circle at top left,#1e3a8a,#0f172a);color:#fff;padding:3.5rem 1.5rem 4.5rem;text-align:center;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg,rgba(56,189,248,.2),transparent 60%);opacity:.6}
+.hero{position:relative;z-index:1;max-width:1100px;margin:auto}
+.hero h1{margin:0;font-size:2.9rem;font-weight:800}
+.hero p{margin:.5rem 0}
+.hero .tagline{font-size:1.2rem;color:#e2e8f0}
+.hero-actions{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:.75rem;justify-content:center}
+.hero-actions a{background:var(--accent);color:#0f172a;text-decoration:none;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;box-shadow:0 10px 30px rgba(14,116,144,.35)}
+.hero-actions a.secondary{background:transparent;border:1px solid rgba(226,232,240,.4);color:#e2e8f0;box-shadow:none}
 section{max-width:1100px;margin:auto;padding:3rem 1.5rem}
-h2{color:var(--primary);border-right:4px solid var(--accent);padding-right:.75rem}
-h3{color:#1e40af}
-.card{background:#fff;border-radius:1rem;padding:1.7rem;box-shadow:0 10px 25px rgba(0,0,0,.06);margin-bottom:1.5rem}
-.badge{display:inline-block;background:#e0f2fe;color:#0369a1;padding:.35rem .8rem;border-radius:.6rem;font-size:.85rem;margin:.2rem}
-.lang-switch button{margin:.3rem;padding:.4rem .8rem;border:none;border-radius:.4rem;cursor:pointer;font-weight:bold}
-footer{background:var(--secondary);color:#cbd5f5;text-align:center;padding:1.5rem}
-.de{display:none;direction:ltr}
+section h2{color:var(--primary);border-right:4px solid var(--accent);padding-right:.75rem;margin-bottom:1.5rem}
+.card{background:var(--surface);border-radius:1.2rem;padding:1.9rem;box-shadow:0 15px 40px rgba(15,23,42,.08);margin-bottom:1.6rem}
+.grid{display:grid;gap:1.5rem}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.badge{display:inline-flex;align-items:center;gap:.4rem;background:#e0f2fe;color:#0369a1;padding:.35rem .85rem;border-radius:.6rem;font-size:.85rem;margin:.2rem}
+.timeline{display:grid;gap:1.5rem}
+.timeline-item{background:var(--surface);padding:1.5rem;border-radius:1rem;border-right:5px solid var(--accent);box-shadow:0 10px 30px rgba(15,23,42,.06)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem}
+.stat{background:var(--surface);padding:1.2rem;border-radius:1rem;text-align:center;border:1px solid #e2e8f0}
+.stat strong{display:block;font-size:1.8rem;color:var(--primary)}
+footer{background:var(--secondary);color:#cbd5f5;text-align:center;padding:1.8rem}
+.lang-switch{margin-top:1.2rem;display:flex;gap:.5rem;justify-content:center}
+.lang-switch button{margin:.2rem;padding:.45rem .9rem;border:none;border-radius:.6rem;cursor:pointer;font-weight:700;background:#1f2937;color:#e2e8f0}
+.lang-switch button.active{background:var(--accent);color:#0f172a}
+.ar{display:block}
+.en{display:none;direction:ltr}
+.contact{display:flex;flex-direction:column;gap:.4rem}
+.contact a{color:inherit;text-decoration:none}
+.highlight{color:var(--glow);font-weight:700}
+@media (max-width:720px){
+  .hero h1{font-size:2.3rem}
+  .hero-actions{flex-direction:column}
+}
 </style>
 </head>
 <body>
 <header>
-<h1>Alaoddin AlHaj Omaier</h1>
-<p class="ar">منسق إدارة معلومات | مطور ويب Python</p>
-<p class="de">Information Management Coordinator | Python Web Developer</p>
-<p>📧 alaoddinalhajomaier@gmail.com | 📱 +49 15560607288</p>
-<div class="lang-switch">
-<button onclick="setLang('ar')">العربية</button>
-<button onclick="setLang('de')">Deutsch</button>
-</div>
+  <div class="hero">
+    <p class="tagline ar">مرحبًا، أنا <span class="highlight">علاء الدين الحاج عمير</span></p>
+    <p class="tagline en">Hello, I'm <span class="highlight">Alaoddin Alhaj Omaier</span></p>
+    <h1 class="ar">صانع أثرٍ بالبيانات والتقنية</h1>
+    <h1 class="en">Turning data into impact & elegant web experiences</h1>
+    <p class="ar">منسق إدارة معلومات | مطور ويب Python | شغوف بتحويل الفوضى إلى قرارات واضحة</p>
+    <p class="en">Information Management Coordinator | Python Web Developer | Turning complexity into clarity</p>
+    <div class="hero-actions">
+      <a href="#about" class="ar">اقرأ قصتي</a>
+      <a href="#about" class="en">Read my story</a>
+      <a href="#contact" class="secondary ar">تواصل معي</a>
+      <a href="#contact" class="secondary en">Get in touch</a>
+    </div>
+    <div class="lang-switch">
+      <button onclick="setLang('ar')" class="active" id="btn-ar">العربية</button>
+      <button onclick="setLang('en')" id="btn-en">English</button>
+    </div>
+  </div>
 </header>
 
-<section>
-<h2 class="ar">الملف الشخصي</h2>
-<h2 class="de">Profil</h2>
-<div class="card">
-<p class="ar">أمتلك أكثر من أربع سنوات خبرة في إدارة المعلومات وتحليل البيانات ضمن العمل الإنساني وإدارة الكوارث، مع خبرة في تطوير تطبيقات ويب باستخدام Python وDjango وبناء واجهات أمامية حديثة.</p>
-<p class="de">Information-Management-Spezialist mit über vier Jahren Erfahrung in der humanitären Arbeit und im Katastrophenmanagement sowie in der Entwicklung von Webanwendungen mit Python und Django.</p>
-</div>
+<section id="about">
+  <h2 class="ar">قصتي باختصار</h2>
+  <h2 class="en">My story in a snapshot</h2>
+  <div class="card">
+    <p class="ar">أمتلك أكثر من أربع سنوات خبرة في إدارة المعلومات وتحليل البيانات ضمن العمل الإنساني وإدارة الكوارث، وأقود مبادرات تحول البيانات إلى قرارات عملية. أؤمن أن البيانات ليست مجرد أرقام، بل قصص تُقاس وتُترجم إلى أثر ملموس. في الجانب التقني، أبني تطبيقات ويب باستخدام Python وDjango مع واجهات عصرية تركز على تجربة المستخدم.</p>
+    <p class="en">With 4+ years in information management and data analysis across humanitarian and disaster-response programs, I translate raw data into practical decisions. I also build modern web applications using Python and Django, always focusing on clarity and user experience.</p>
+  </div>
 </section>
 
 <section>
-<h2 class="ar">مجالات الخبرة</h2>
-<h2 class="de">Fachgebiete</h2>
-<div class="card">
-<p class="ar">تحليل البيانات – إدارة البيانات – التصور البياني – إعداد التقارير – M&E – التدريب وبناء القدرات – إدارة الكوارث</p>
-<p class="de">Datenanalyse – Datenmanagement – Datenvisualisierung – Berichterstattung – Monitoring & Evaluation – Schulungen – Katastrophenmanagement</p>
-</div>
+  <h2 class="ar">أثر سريع بالأرقام</h2>
+  <h2 class="en">Impact at a glance</h2>
+  <div class="stats">
+    <div class="stat">
+      <strong>150+</strong>
+      <span class="ar">متطوع مدرّب</span>
+      <span class="en">Volunteers trained</span>
+    </div>
+    <div class="stat">
+      <strong>4+ سنوات</strong>
+      <span class="ar">خبرة في إدارة المعلومات</span>
+      <span class="en">Years in IM</span>
+    </div>
+    <div class="stat">
+      <strong>6</strong>
+      <span class="ar">لوحات بيانات رئيسية</span>
+      <span class="en">Core dashboards</span>
+    </div>
+    <div class="stat">
+      <strong>2</strong>
+      <span class="ar">أنظمة GIS منشأة</span>
+      <span class="en">GIS systems launched</span>
+    </div>
+  </div>
 </section>
 
 <section>
-<h2 class="ar">الخبرة العملية</h2>
-<h2 class="de">Berufserfahrung</h2>
-<div class="card">
-<h3 class="ar">منسق إدارة معلومات</h3>
-<h3 class="de">Information Management Koordinator</h3>
-<p><strong>Syrian Arab Red Crescent – Deir Ezzor</strong></p>
-<p class="ar">سبتمبر 2022 – أبريل 2024</p>
-<p class="de">September 2022 – April 2024</p>
-<ul class="ar">
-<li>تنسيق وتحليل البيانات لدعم اتخاذ القرار.</li>
-<li>إعداد تقارير ولوحات بيانات وخرائط تحليلية.</li>
-<li>تطوير آليات لجمع ومعالجة المعلومات.</li>
-<li>تدريب أكثر من 150 متطوع على KoBo و ODK.</li>
-<li>إنشاء نظام GIS لتسجيل المنشآت.</li>
-<li>إعداد تقارير إنفوجرافيك سنوية.</li>
-</ul>
-<ul class="de">
-<li>Datenkoordination und Analyse zur Entscheidungsfindung.</li>
-<li>Erstellung von Berichten, Dashboards und Karten.</li>
-<li>Entwicklung von Datenerfassungs- und Verarbeitungssystemen.</li>
-<li>Schulung von über 150 Freiwilligen in KoBo und ODK.</li>
-<li>Entwicklung eines GIS-Systems für Einrichtungen.</li>
-<li>Erstellung jährlicher Infografik-Berichte.</li>
-</ul>
-</div>
-
-<div class="card">
-<h3 class="ar">مساعد منسق إدارة معلومات</h3>
-<h3 class="de">Assistant Information Management Koordinator</h3>
-<p><strong>Syrian Arab Red Crescent – Deir Ezzor</strong></p>
-<p class="ar">يناير 2020 – أغسطس 2020</p>
-<p class="de">Januar 2020 – August 2020</p>
-<ul class="ar">
-<li>تنظيف وتحليل البيانات لضمان جودتها.</li>
-<li>إنشاء Dashboards وخرائط تحليليّة.</li>
-<li>تطوير أداة Excel لإدارة المستودعات.</li>
-</ul>
-<ul class="de">
-<li>Datenbereinigung und Analyse zur Sicherstellung der Qualität.</li>
-<li>Erstellung von Dashboards und analytischen Karten.</li>
-<li>Entwicklung eines Excel-Tools für Lagerverwaltung.</li>
-</ul>
-</div>
-
-<div class="card">
-<h3 class="ar">متطوع</h3>
-<h3 class="de">Freiwilliger</h3>
-<p><strong>Syrian Arab Red Crescent – Deir Ezzor</strong></p>
-<p class="ar">يونيو 2016 – ديسمبر 2019</p>
-<p class="de">Juni 2016 – Dezember 2019</p>
-<ul class="ar">
-<li>المشاركة في فرق إدارة الكوارث (تقييم، تسجيل، توزيع).</li>
-<li>قيادة وحدة توزيع لأكثر من سنة ونصف.</li>
-</ul>
-<ul class="de">
-<li>Mitarbeit in Katastrophenmanagement-Teams (Bewertung, Registrierung, Verteilung).</li>
-<li>Leitung einer Verteilungseinheit für über 1,5 Jahre.</li>
-</ul>
-</div>
+  <h2 class="ar">ما الذي أقدمه؟</h2>
+  <h2 class="en">What I bring</h2>
+  <div class="grid grid-3">
+    <div class="card">
+      <h3 class="ar">حوكمة البيانات</h3>
+      <h3 class="en">Data governance</h3>
+      <p class="ar">تصميم نماذج جمع البيانات، وتنظيفها، وتوثيقها لضمان جودة عالية.</p>
+      <p class="en">Building data collection, cleaning, and documentation frameworks for quality.</p>
+    </div>
+    <div class="card">
+      <h3 class="ar">التحليل والتصور</h3>
+      <h3 class="en">Analytics & visualization</h3>
+      <p class="ar">إنتاج لوحات معلومات وتقارير إنفوجرافيك تحكي القصة وراء الأرقام.</p>
+      <p class="en">Creating dashboards and infographics that tell a story.</p>
+    </div>
+    <div class="card">
+      <h3 class="ar">تطوير الويب</h3>
+      <h3 class="en">Web development</h3>
+      <p class="ar">بناء تطبيقات Django مرنة مع واجهات حديثة سهلة الاستخدام.</p>
+      <p class="en">Delivering Django applications with modern, friendly interfaces.</p>
+    </div>
+  </div>
 </section>
 
 <section>
-<h2 class="ar">المهارات التقنية</h2>
-<h2 class="de">Technische Fähigkeiten</h2>
-<div class="card">
-<p class="ar">Python, Django, Django REST, HTML, CSS, JavaScript, Power BI, MS Excel, ArcGIS, KoBo Toolbox, ODK, Nmap, Metasploit, Windows, Kali Linux</p>
-<p class="de">Python, Django, Django REST, HTML, CSS, JavaScript, Power BI, MS Excel, ArcGIS, KoBo Toolbox, ODK, Nmap, Metasploit, Windows, Kali Linux</p>
-</div>
+  <h2 class="ar">محطات مهنية مميزة</h2>
+  <h2 class="en">Career milestones</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3 class="ar">منسق إدارة معلومات</h3>
+      <h3 class="en">Information Management Coordinator</h3>
+      <p class="ar"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2022 - 2024</p>
+      <p class="en"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2022 - 2024</p>
+      <ul class="ar">
+        <li>تنسيق وتحليل البيانات لدعم اتخاذ القرار.</li>
+        <li>إعداد لوحات بيانات وخرائط تحليلية.</li>
+        <li>تدريب أكثر من 150 متطوع على KoBo و ODK.</li>
+      </ul>
+      <ul class="en">
+        <li>Coordinated and analyzed data to support decision-making.</li>
+        <li>Built dashboards and analytical maps.</li>
+        <li>Trained 150+ volunteers on KoBo & ODK.</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <h3 class="ar">مساعد منسق إدارة معلومات</h3>
+      <h3 class="en">Assistant Information Management Coordinator</h3>
+      <p class="ar"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2020</p>
+      <p class="en"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2020</p>
+      <ul class="ar">
+        <li>تنظيف وتحليل البيانات لضمان الجودة.</li>
+        <li>إنشاء Dashboards وخرائط تحليليّة.</li>
+        <li>تطوير أدوات Excel لإدارة المستودعات.</li>
+      </ul>
+      <ul class="en">
+        <li>Cleaned and analyzed datasets to ensure quality.</li>
+        <li>Created dashboards and analytical maps.</li>
+        <li>Built Excel tools for warehouse management.</li>
+      </ul>
+    </div>
+    <div class="timeline-item">
+      <h3 class="ar">متطوع في إدارة الكوارث</h3>
+      <h3 class="en">Disaster Management Volunteer</h3>
+      <p class="ar"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2016 - 2019</p>
+      <p class="en"><strong>Syrian Arab Red Crescent – Deir Ezzor</strong> | 2016 - 2019</p>
+      <ul class="ar">
+        <li>المشاركة في فرق التقييم والتسجيل والتوزيع.</li>
+        <li>قيادة وحدة توزيع لأكثر من سنة ونصف.</li>
+      </ul>
+      <ul class="en">
+        <li>Supported assessment, registration, and distribution teams.</li>
+        <li>Led a distribution unit for 1.5+ years.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2 class="ar">مهاراتي التقنية</h2>
+  <h2 class="en">Tech stack</h2>
+  <div class="card">
+    <div>
+      <span class="badge">Python</span>
+      <span class="badge">Django</span>
+      <span class="badge">Django REST</span>
+      <span class="badge">HTML/CSS/JS</span>
+      <span class="badge">Power BI</span>
+      <span class="badge">ArcGIS</span>
+      <span class="badge">KoBo Toolbox</span>
+      <span class="badge">ODK</span>
+      <span class="badge">Excel</span>
+      <span class="badge">Kali Linux</span>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="ar">لنصنع أثرًا معًا</h2>
+  <h2 class="en">Let’s build impact together</h2>
+  <div class="card contact">
+    <p class="ar">هل تبحث عن شخص يحول البيانات إلى قرارات أو يبني منصة ويب موثوقة؟ يسعدني سماعك.</p>
+    <p class="en">Need someone to turn data into decisions or build a reliable web platform? Let's talk.</p>
+    <p>📧 <a href="mailto:alaoddinalhajomaier@gmail.com">alaoddinalhajomaier@gmail.com</a></p>
+    <p>📱 <a href="tel:+4915560607288">+49 15560607288</a></p>
+  </div>
 </section>
 
 <footer>
-<p>© 2025 Alaoddin Alhaj Omaier</p>
+  <p class="ar">© 2025 علاء الدين الحاج عمير — موقع شخصي</p>
+  <p class="en">© 2025 Alaoddin Alhaj Omaier — Personal site</p>
 </footer>
+
 <script>
 function setLang(lang){
- document.documentElement.dir = lang==='ar'?'rtl':'ltr';
- document.querySelectorAll('.ar').forEach(e=>e.style.display=lang==='ar'?'block':'none');
- document.querySelectorAll('.de').forEach(e=>e.style.display=lang==='de'?'block':'none');
+  const isArabic = lang === 'ar';
+  document.documentElement.dir = isArabic ? 'rtl' : 'ltr';
+  document.querySelectorAll('.ar').forEach((el)=>{el.style.display = isArabic ? 'block' : 'none';});
+  document.querySelectorAll('.en').forEach((el)=>{el.style.display = isArabic ? 'none' : 'block';});
+  document.getElementById('btn-ar').classList.toggle('active', isArabic);
+  document.getElementById('btn-en').classList.toggle('active', !isArabic);
 }
 </script>
 </body>
 </html>
-
-
